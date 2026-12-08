@@ -30,6 +30,23 @@ Android音楽プレイヤーです。
 
 
 
+
+## 安全性・プライバシー・サポート
+
+- [プライバシーについて](PRIVACY.md)
+- [Androidの使用権限](PERMISSIONS.md)
+- [セキュリティ報告](SECURITY.md)
+- [更新履歴](CHANGELOG.md)
+
+公式配布APK：[v1.0.8](https://github.com/884poki-beep/Build-DONIX-Android/releases/download/v1.0.8/app-release.apk)。Androidでは提供元不明のアプリの確認が表示される場合があります。公式配布元と警告内容を確認し、必要な場合のみインストールを許可してください。安全性を保証するものではありません。更新時は同じ署名のAPKで上書きし、事前に大切なデータをバックアップしてください。
+
+開発：dongurikobo / poki
+
+[X (@pokiposty)](https://x.com/pokiposty) ・ [不具合報告・機能要望](https://github.com/884poki-beep/Build-DONIX-Android/issues)（個人情報や私的なファイルは投稿しないでください）
+
+<details>
+<summary>旧テスト版の開発資料（現在の正式版の仕様とは異なる場合があります）</summary>
+
 # DONIX Music Player — Androidテスト版
 
 Ver.14のWebアプリを、オフラインで動くAndroid WebViewに同梱したプロジェクトです。
@@ -48,3 +65,5 @@ Ver.14のWebアプリを、オフラインで動くAndroid WebViewに同梱し�
 - Apple Music・Spotifyの外部リンク先は通信が必要で、現状はWebView内での動作です。
 - このAPKは開発用デバッグ署名です。Google Play提出には別途AAB、リリース署名、審査対応が必要です。
 - GitHub Actionsが成功するかは実際のGitHub上で確認してください（この環境ではビルド実行していません）。
+
+</details>
