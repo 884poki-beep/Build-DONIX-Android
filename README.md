@@ -42,6 +42,8 @@ Android音楽プレイヤーです。
 
 開発：dongurikobo / poki
 
+**UI/UXデザイン：mochi** — [@mochimusicpop](https://x.com/mochimusicpop)
+
 [X (@pokiposty)](https://x.com/pokiposty) ・ [不具合報告・機能要望](https://github.com/884poki-beep/Build-DONIX-Android/issues)（個人情報や私的なファイルは投稿しないでください）
 
 <details>
